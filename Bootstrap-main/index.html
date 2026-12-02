@@ -1,0 +1,259 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>El Ojo del Detective</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- CSS propio -->
+  <link rel="stylesheet" href="miestilos.css">
+</head>
+
+<body>
+
+<nav class="navbar navbar-expand-lg fixed-top navbar-dark navbar-expediente">
+  <div class="container-fluid">
+
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+      aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" href="#historia">Aventura gráfica</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#imagenes">Proceso de imágenes</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#programacion">Proceso de programación</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" href="#juego">Videojuego</a>
+        </li>
+      </ul>
+
+      <span class="navbar-text">
+        El Ojo del Detective
+        <img src="img/lupa.png" class="img-thumbnail" alt="Ícono de lupa del expediente">
+      </span>
+    </div>
+
+  </div>
+</nav>
+
+  <!-- PRESENTACIÓN -->
+  <header class="presentacion">
+    <div class="container">
+      <div class="contenido-principal">
+
+        <p class="subtitulo">EXPEDIENTE N° 001</p>
+
+        <h1>El Ojo del Detective</h1>
+
+        <p class="descripcion">
+          Una aventura gráfica interactiva y un Juego donde cada pista
+          puede acercarte a la verdad. ¿Podrás resolver el misterio?
+        </p>
+
+        <img src="img/portada.jpg"
+          class="img-fluid portada"
+          alt="Portada de El Ojo del Detective">
+
+        <h2>Alumnos</h2>
+
+        <details class="accordion-item" name="accordionExample">
+          <summary class="accordion-header">
+            Marcos Damian Gonzales
+            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m2 5 6 6 6-6"/>
+            </svg>
+          </summary>
+
+          <div class="accordion-body">
+            <strong>Creación del Navbar, poner la aventura gráfica y el videojuego, secciones y footer.</strong>
+          </div>
+        </details>
+
+        <details class="accordion-item" name="accordionExample">
+          <summary class="accordion-header">
+            Franco Galeazzi
+            <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+              <path d="m2 5 6 6 6-6"/>
+            </svg>
+          </summary>
+
+          <div class="accordion-body">
+            <strong>Escritura de la historia original desde cero y desarrollo técnico de la lógica interactiva del juego point and click en p5.js.</strong>
+          </div>
+        </details>
+
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTENIDO -->
+  <main class="container contenido">
+
+    <!-- AVENTURA GRÁFICA -->
+    <section id="historia" class="seccion">
+
+      <h2>Aventura Gráfica</h2>
+
+      <p class="texto-intro">
+        Conocé el universo, los personajes y el misterio
+        que da origen a nuestra aventura gráfica.
+      </p>
+
+      <div class="contenedor-juego">
+        <iframe
+          src="p52/index.html"
+          title="Aventura Gráfica - El Ojo del Detective"
+          allow="autoplay"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <div class="text-center mt-3">
+        <a href="p52/index.html" target="_blank" rel="noopener" class="btn btn-dark">
+          Abrir Aventura Gráfica en nueva pestaña
+        </a>
+      </div>
+
+    </section>
+
+    <!-- PROCESO DE IMÁGENES -->
+    <section id="imagenes" class="seccion">
+
+      <h2>Proceso de imágenes</h2>
+
+      <p class="texto-intro">
+        Exploración y desarrollo visual de nuestra aventura.
+      </p>
+
+      <div class="row g-4">
+
+        <div class="col-12 col-md-4">
+          <div class="card tarjeta h-100">
+            <img src="img/proceso-1-boceto.jpg" class="card-img-top" alt="Primera generación del despacho y los personajes">
+
+            <div class="card-body">
+              <h5 class="card-title">Primer acercamiento visual</h5>
+              <p class="card-text">
+                Primera generación de escena con enfoque más ilustrado para definir el despacho, el expediente y el tono general.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <div class="card tarjeta h-100">
+            <img src="img/proceso-2-noir.jpg" class="card-img-top" alt="Escena del despacho con estética noir e iluminación cálida">
+
+            <div class="card-body">
+              <h5 class="card-title">Estética noir e iluminación</h5>
+              <p class="card-text">
+                Búsqueda de una atmósfera más oscura y cinematográfica, con luces cálidas focalizadas, sombras profundas y lluvia.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-12 col-md-4">
+          <div class="card tarjeta h-100">
+            <img src="img/proceso-3-composicion.jpg" class="card-img-top" alt="Caliejón lluvioso con figura lateral y escena iluminada al fondo">
+
+            <div class="card-body">
+              <h5 class="card-title">Composición y profundidad</h5>
+              <p class="card-text">
+                Buscamos planos interesantes como este encuadre en callejón lluvioso con reflejos en el suelo y una figura lateral que aporta profundidad hacia la escena iluminada al fondo.
+              </p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- PROGRAMACIÓN -->
+    <section id="programacion" class="seccion">
+
+      <h2>Proceso de programación</h2>
+
+      <p class="texto-intro">
+        Conocé cómo construimos y programamos nuestra aventura.
+      </p>
+
+      <div class="card tarjeta">
+        <div class="card-body">
+
+          <h5 class="card-title">Desarrollo del proyecto</h5>
+
+          <p class="card-text">
+            En esta sección explicamos las herramientas, funciones y recursos de programación utilizados para desarrollar el juego:
+          </p>
+
+          <ul class="card-text">
+            <li><strong>p5.js y p5.sound:</strong> renderizado del canvas interactivo, carga de imágenes y audios, y manejo de eventos del mouse y teclado (<code>mousePressed</code>, <code>keyPressed</code>, <code>map</code>).</li>
+            <li><strong>Flujo narrativo y estados:</strong> control de escenas, rutas narrativas y pantallas finales (como el sistema de <code>estado</code> y <code>cargarTextos</code> en la aventura gráfica) para guiar la progresión del jugador.</li>
+            <li><strong>Interactividad y zonas sensibles:</strong> detección de áreas clicables y efectos visuales al pasar el cursor (<code>mouseX</code>, <code>mouseY</code>, <code>cursor(HAND)</code> y etiquetas flotantes de acción).</li>
+            <li><strong>Gestión sonora:</strong> reproducción en loop, pausa/detención con atajos de teclado y control de volumen en tiempo real.</li>
+            <li><strong>Programación orientada a objetos:</strong> organización de pantallas, controles y mecánicas mediante clases como <code>GestorAventura</code>, <code>Boton</code> y <code>EvidenciaJuicio</code>.</li>
+          </ul>
+
+        </div>
+      </div>
+
+    </section>
+
+    <!-- VIDEOJUEGO -->
+    <section id="juego" class="seccion">
+
+      <h2>Videojuego - El Juicio</h2>
+
+      <p class="texto-intro">
+        ¡Es momento de investigar! Poné a prueba tus habilidades
+        y descubrí cómo termina la historia.
+      </p>
+
+      <div class="contenedor-juego">
+        <iframe
+          src="p5/index.html"
+          title="Videojuego - El Juicio"
+          allow="autoplay"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <div class="text-center mt-3">
+        <a href="p5/index.html" target="_blank" rel="noopener" class="btn btn-dark">
+          Abrir Videojuego en nueva pestaña
+        </a>
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>El Ojo del Detective</p>
+    <p>Diseño Multimedial - 2026 - Hecho por Marcos Damian Gonzales y Franco Galeazzi con Bootstrap JS</p>
+
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+
+</body>
+</html>
